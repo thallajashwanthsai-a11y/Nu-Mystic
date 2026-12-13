@@ -64,7 +64,7 @@ Nu-Mystic/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/thallajashwanthsai-a11y/Nu-Mystic.git
 ```
 
 ### 2. Open the project folder
