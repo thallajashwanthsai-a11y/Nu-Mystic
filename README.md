@@ -138,3 +138,16 @@ Developed as part of a Python Development Internship.
 ---
 
 **Nu-Mystic — Guess the Unknown Number.**
+
+---
+
+## Screenshots
+
+### Welcome Screen
+![Nu-Mystic Welcome Screen](screenshots/welcome-screen.png)
+
+### Gameplay Screen
+![Nu-Mystic Gameplay Screen](screenshots/gameplay-screen.png)
+
+### Game History
+![Nu-Mystic Game History](screenshots/game-history.png)
